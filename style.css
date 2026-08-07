@@ -131,7 +131,7 @@ a {
     color: var(--neutral-blue);
 }
 
-.business_partner {
+section .business_partner {
     padding: 20px 100px;
     display: flex;
     flex-direction: column;
@@ -164,7 +164,7 @@ a {
     background-color: var(--gray);
 }
 
-.advantages {
+section .advantages {
     padding: 20px 100px;
     display: flex;
     flex-direction: column;
@@ -230,7 +230,7 @@ a {
     font-size: 18px;
 }
 
-.services{
+section .services{
     padding: 100px 100px;
     display: flex;
     align-items: center;
@@ -377,7 +377,7 @@ a {
     border: none;
     margin: 30px 0px;
 }
-.the-professional {
+section .the-professional {
     padding: 20px 100px;
     display: flex;
     align-items: center;
@@ -477,7 +477,7 @@ a {
     padding: 2px 10px;
     border: 3px solid var(--lite-gray-50);
 }
-.happy_users{
+section .happy_users{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -485,7 +485,7 @@ a {
     height: 500px;
     margin-top: 30px;
 }
-.promotional {
+section .promotional {
     height: 490px;
     background-color: var(--lite-blue);
     background-image: url(images/line.png);
@@ -576,22 +576,30 @@ footer .footer_bottom p{
     color: var(--gray);
     font-size: 16px;
 }
+
+
+
+
+
+
+
 .view_large_screen{
     display: none;
 }
 
 @media (max-width: 1360px) {
-    body{
-        display: none;
-    }
-    section {
-        display: none;
-    }
     .view_large_screen{
         display: flex;
         align-items: center;
         justify-content: center;
     }
+    section {
+        display: none;
+    }
+    footer {
+        display: none;
+    }
+
     
     
 }
